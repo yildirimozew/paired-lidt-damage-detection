@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-20",
+  "tests_passed": 10,
+  "image_hashes_verified": 2728,
+  "development_pairs": 1161,
+  "independent_pairs": 203,
+  "shared_image_hashes_between_splits": 0,
+  "annotation_coordinate_parity": "passed",
+  "inner_fold_membership_parity": "passed",
+  "sampler_batch_parity_epochs": [
+    0,
+    1,
+    21
+  ],
+  "variance_recomputed_pairs": 1161,
+  "variance_changed_decisions": 0,
+  "variance_max_probability_delta": 3.438284157386562e-08,
+  "full_neural_retraining_performed": false,
+  "independent_checkpoint_changed": false
+}

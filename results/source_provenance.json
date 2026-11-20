@@ -1,0 +1,42 @@
+{
+  "snapshot_date": "2026-11-20",
+  "development_pairs": 1161,
+  "independent_pairs": 203,
+  "seeds": [
+    20260722,
+    20260723,
+    20260724
+  ],
+  "calibration": "two inner grouped folds entirely within each outer training split",
+  "independent_calibration_changed": false,
+  "checkpoint_sha256": "1431fbc33ca3e2763ed16090a777ae65a9faeeac9c81bed2dbc7ea5e3e29d101",
+  "source_sha256": {
+    "outputs/convnext_fixed_epoch_budget/evaluation/by_run.csv": "8cddd0926ced521cda4d2ab24f09bd90bec1dde9d352b81046bd137b50d3e800",
+    "outputs/convnext_fixed_epoch_budget/evaluation/paired_utility.csv": "66e30b8bffc9688385827845a5c70ac8b72dcee1cba67d6e935efcb5ba2455d7",
+    "outputs/manuscript_nested_calibration_correction/paired_session_intervals/paired_differences.csv": "40ee5e0386eb63043b0b25829ef473106524d14698943ba17a19b637463729ca",
+    "outputs/independent_session_report/session_proportions_wilson.csv": "75d2e2bb3d664e73b9d6606a9c0cc92b6b08c0c5e37b89c234349f9ea68950fd",
+    "outputs/independent_session_report/session_metrics.csv": "8dc74867869837a7ab9d8cfad80e8092c819b527de8b5c9af284a75bd3c266ce",
+    "artifact_rescoring.csv": "69aba7573025fb09f611aac95d3406295d81238fb20e835a38484281b1b2cf1d",
+    "corrected_runs": "e2b2a2a300ded546d9ce51dd009aaddd9ce58151c60a907c129f2c2315435b8c",
+    "corrected_baselines": "4201e913083a44e7b3693a41f01f90f03eb69f2bfb175bddb7d8657637758da8"
+  },
+  "archived_predictions": {
+    "filename": "frozen_predictions.zip",
+    "bytes": 1376502,
+    "sha256": "4f3b3f1ae1bb44173e6d8a0b21c980bff0e04b3ef952fe2d1ce0b3a4aee2034d",
+    "url": "https://github.com/yildirimozew/paired-lidt-damage-detection/releases/download/paper-data-v1/frozen_predictions.zip"
+  },
+  "unchanged_source_sha256": {
+    "configs/dis_observability_experiment.json": "aa4d0914e0d0f07ca1cdbb774f57b9fbe15a16eab00fb00c74a379561231d4be",
+    "outputs/dis_inclusive_final_convnext/calibration/lock.json": "581a27ce25945fa2af864ac261f1f41a42137cf159f7f59be72c0b199e6e5bc3",
+    "outputs/dis_inclusive_final_convnext/independent/metrics.json": "6129d8cf2c167993d04541cfae2fe7c11ca65a61ef6bd75a5b69030f3b486479",
+    "outputs/dis_observability_experiment/evaluation/summary.csv": "8893c09cd47e4e9175a1232053704a7a452b267c1bf4b5d0f65765d7a3ebe953",
+    "outputs/dis_observability_experiment/evaluation/feature_logistic/seed_20260722/metrics.json": "0547c03b63a076d154d527cc7c9776009e010b6a0d16bcc9bd65fea2d1efeae4",
+    "outputs/dis_observability_experiment/evaluation/convnext_base/seed_20260722/metrics.json": "2517d6d7d18897d3dee864762b288d98b7d760b66a434ed12daa0af9968939c2",
+    "outputs/dis_observability_experiment/evaluation/convnext_base/seed_20260723/metrics.json": "e895b2f1e207b0c7f7057f2be5bff1c91da3d985e5485c0c937248374ec1db55",
+    "outputs/dis_observability_experiment/evaluation/convnext_base/seed_20260724/metrics.json": "10b24a9c646b14ae510ad2edda7dabbb851bfcbfb729cd4a36ed399f438164c5",
+    "outputs/dis_observability_experiment/evaluation/densenet121/seed_20260722/metrics.json": "59af7d067556a8c1ed5cd46fd39fe186fa36f196995adf4484b760f33488333f",
+    "outputs/dis_observability_experiment/evaluation/densenet121/seed_20260723/metrics.json": "323b523cf1a28cf20b1b4fe02037124b1e8071a07e9586d20750465606bcd137",
+    "outputs/dis_observability_experiment/evaluation/densenet121/seed_20260724/metrics.json": "51ed2bda6db6dfa1176bcb2d53b46aa28397a3494e5d09391c59cee5538db134"
+  }
+}

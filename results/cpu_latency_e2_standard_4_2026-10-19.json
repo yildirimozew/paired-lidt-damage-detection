@@ -1,0 +1,57 @@
+{
+  "model": "ConvNeXt-Base paper-inclusive-v1",
+  "device": "cpu",
+  "cpu_threads": {
+    "1": {
+      "checkpoint_load_seconds": 2.135104668999986,
+      "mean_ms": 559.8682488999988,
+      "median_ms": 557.3515209999869,
+      "p90_ms": 565.9219500000177,
+      "p95_ms": 575.8278810000093,
+      "std_ms": 7.620169964830032,
+      "pairs_per_second_from_mean": 1.786134509261331,
+      "decisions": {
+        "damage": 27,
+        "no_damage": 53
+      }
+    },
+    "2": {
+      "checkpoint_load_seconds": 1.7918103570000028,
+      "mean_ms": 311.3821687499996,
+      "median_ms": 310.2306730000066,
+      "p90_ms": 316.69704100002605,
+      "p95_ms": 322.6415050000071,
+      "std_ms": 5.084877922990717,
+      "pairs_per_second_from_mean": 3.2114876841354176,
+      "decisions": {
+        "damage": 27,
+        "no_damage": 53
+      }
+    },
+    "4": {
+      "checkpoint_load_seconds": 1.7240360280000004,
+      "mean_ms": 316.0727372750017,
+      "median_ms": 305.58330100001285,
+      "p90_ms": 314.55561000001353,
+      "p95_ms": 323.73302100000956,
+      "std_ms": 78.98506672816002,
+      "pairs_per_second_from_mean": 3.163828707978511,
+      "decisions": {
+        "damage": 27,
+        "no_damage": 53
+      }
+    }
+  },
+  "platform": "Linux-6.8.0-1070-gcp-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "torch": "2.9.1+cpu",
+  "torchvision": "0.24.1+cpu",
+  "iterations_per_thread_setting": 80,
+  "warmup_per_thread_setting": 8,
+  "timing_scope": "complete predict_pair call, including image loading, preprocessing, and model inference",
+  "examples": [
+    "examples/clear_damage_01/before.png",
+    "examples/discoloration_01/before.png",
+    "examples/no_damage_01/before.png"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "model_name": "convnext_base",
+  "model_version": "paper-inclusive-v1",
+  "initialization": "ImageNet-1K",
+  "positive_class": ["clear_damage", "discoloration"],
+  "image_size": 224,
+  "adaptive_percentile": 99.0,
+  "adaptive_scale_floor": 16.0,
+  "channels": ["positive_change", "negative_change", "absolute_change"],
+  "imagenet_mean": [0.485, 0.456, 0.406],
+  "imagenet_std": [0.229, 0.224, 0.225],
+  "temperature": 2.0812259182154498,
+  "decision_threshold": 0.7789226283033103,
+  "threshold_objective": "0.60 * damage_recall + 0.40 * specificity",
+  "epochs": 22,
+  "seed": 20260722,
+  "augmentation": "none",
+  "registration": "none",
+  "advisory_only": true
+}
+

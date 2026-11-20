@@ -1,0 +1,23 @@
+{
+  "source": "All primary-run development out-of-fold logits; parameters locked for the final refit and independent evaluation.",
+  "seed": 20260722,
+  "temperature": 2.0812259182154498,
+  "threshold": 0.7789226283033103,
+  "threshold_objective": "0.60_damage_recall_plus_0.40_specificity",
+  "oof_metrics": {
+    "n": 1161,
+    "true_positive": 605,
+    "true_negative": 358,
+    "false_positive": 52,
+    "false_negative": 146,
+    "utility": 0.8326238186483064,
+    "accuracy": 0.8294573643410853,
+    "auroc": 0.8973514988145886,
+    "damage_recall": 0.8055925432756325,
+    "clear_damage_recall": 0.9163879598662207,
+    "discoloration_recall": 0.37254901960784315,
+    "specificity": 0.8731707317073171
+  },
+  "oof_predictions_sha256": "4d20070dafcb2f0fae79e85ac419ce7fb18fde5304dd961d60c03593eb91c504",
+  "metrics_interpretation": "oof_metrics are calibration-fit diagnostics, not fold-excluded development evaluation. Use development_primary_crossfit.json for evaluated development metrics."
+}

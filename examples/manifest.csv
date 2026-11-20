@@ -1,0 +1,4 @@
+example_id,label,morphology,before_path,after_path,difference_path,microscope_path,selected_for_release
+clear_damage_01,damage,clear_damage,clear_damage_01/before.png,clear_damage_01/after.png,clear_damage_01/difference.png,clear_damage_01/microscope.png,manual_microscope_match
+discoloration_01,damage,discoloration,discoloration_01/before.png,discoloration_01/after.png,discoloration_01/difference.png,discoloration_01/microscope.png,manual_microscope_match
+no_damage_01,no_damage,none,no_damage_01/before.png,no_damage_01/after.png,no_damage_01/difference.png,no_damage_01/microscope.png,manual_microscope_match

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or model, please cite the associated manuscript."
+title: "Machine Learning for Laser-Induced Damage Detection from Paired Surface Images"
+type: software
+authors:
+  - family-names: Özen
+    given-names: Yildirim
+  - family-names: Chauvin
+    given-names: Adrien
+  - family-names: Kramer
+    given-names: Daniel
+  - family-names: Peceli
+    given-names: Davorin
+    email: davorin.peceli@eli-laser.eu
+date-released: 2026-11-20
+repository-code: "https://github.com/yildirimozew/paired-lidt-damage-detection"
+

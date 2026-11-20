@@ -1,0 +1,27 @@
+{
+  "release": "paper-data-v1",
+  "assets": {
+    "development": {
+      "filename": "development_images.zip",
+      "bytes": 77340379,
+      "sha256": "cb0c318cfb4f7efb93d3ba4656fd6f051746ebd2c868724c183ffb0813533278",
+      "pairs": 1161,
+      "images": 2322,
+      "url": "https://github.com/yildirimozew/paired-lidt-damage-detection/releases/download/paper-data-v1/development_images.zip"
+    },
+    "independent_evaluation": {
+      "filename": "independent_evaluation_images.zip",
+      "bytes": 5896155,
+      "sha256": "c370f6cb5304ce665592315d24a1bda13e3ecb67d06a2398ce1dab5f0140ec56",
+      "pairs": 203,
+      "images": 406,
+      "url": "https://github.com/yildirimozew/paired-lidt-damage-detection/releases/download/paper-data-v1/independent_evaluation_images.zip"
+    },
+    "predictions": {
+      "filename": "frozen_predictions.zip",
+      "bytes": 1376502,
+      "sha256": "4f3b3f1ae1bb44173e6d8a0b21c980bff0e04b3ef952fe2d1ce0b3a4aee2034d",
+      "url": "https://github.com/yildirimozew/paired-lidt-damage-detection/releases/download/paper-data-v1/frozen_predictions.zip"
+    }
+  }
+}
